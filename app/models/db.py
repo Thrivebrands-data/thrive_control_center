@@ -39,3 +39,19 @@ class ClientOverride(SQLModel, table=True):
     client_key: str = Field(primary_key=True)
     bat_path: Optional[str] = None
     updated_at: datetime = Field(default_factory=datetime.utcnow)
+
+
+class Project(SQLModel, table=True):
+    __tablename__ = "projects"
+
+    id: Optional[int] = Field(default=None, primary_key=True)
+    tab: str  # Live | Inactive | Down | Pipeline
+    project: str
+    task_features: str
+    phase: Optional[str] = None
+    department: Optional[str] = None
+    req_ref: Optional[str] = None
+    status: Optional[str] = None
+    remark: Optional[str] = None
+    created_at: datetime = Field(default_factory=datetime.utcnow)
+    updated_at: datetime = Field(default_factory=datetime.utcnow)

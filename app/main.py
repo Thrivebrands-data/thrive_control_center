@@ -9,6 +9,7 @@ from app.api.routes.clients import router as clients_router
 from app.api.routes.logs import router as logs_router
 from app.api.routes.mysql import router as mysql_router
 from app.api.routes.pipeline import router as pipeline_router
+from app.api.routes.projects import router as projects_router
 from app.api.routes.runs import router as runs_router
 from app.api.routes.scripts import router as scripts_router
 from app.core.config import parse_origins, settings
@@ -35,6 +36,7 @@ app.add_middleware(
 app.include_router(clients_router)
 app.include_router(pipeline_router)
 app.include_router(logs_router)
+app.include_router(projects_router)
 app.include_router(scripts_router)
 app.include_router(mysql_router)
 app.include_router(runs_router)
