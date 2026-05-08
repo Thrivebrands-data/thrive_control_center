@@ -1,0 +1,7 @@
+ CLIENTS:
+   kinetica:
+     root: "/path/to/kinetica"
+     pipeline_script: "pipeline/run_pipeline.py"
+     bat: "/path/to/kinetica/run_pipeline.bat"
+     log_path: "/path/to/kinetica/logs/log_file.txt"
+     python: "python3"
